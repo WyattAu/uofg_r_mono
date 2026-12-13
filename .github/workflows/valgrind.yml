@@ -8,9 +8,13 @@ on:
     - cron: "0 7 * * 0" # Sundays 07:00 UTC
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   memcheck:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
 
