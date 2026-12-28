@@ -264,3 +264,16 @@ A separate `lint` job runs `scripts/lint-all.R` on `release`.
 - **Missing system libraries during source installs** (`libcurl`, `libgit2`,
   `openssl`, ...): install the corresponding development packages with your
   system package manager.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Contract and structure | `README.md` |
+| Architecture | `ARCHITECTURE.md` |
+| Contribution workflow | `CONTRIBUTING.md` |
+| Build entry point | `Makefile` |
+| Package dependency lockfile | `renv.lock` |
+| Package sources | `packages/` |
+| Build and check scripts | `scripts/` |
+| Site configuration | `_pkgdown.yml` |

@@ -1,0 +1,12 @@
+# uofg_r_mono
+
+> [![CI](https://github.com/WyattAu/uofg_r_mono/actions/workflows/ci.yml/badge.svg)](https://github.com/WyattAu/uofg_r_mono/actions/workflows/ci.yml) [![coverage](https://img.shields.io/endpoint?url=https://wyattau.github.io/uofg_r_mono/coverage.json)](https://wyattau.github.io/uofg_r_mono/) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+- [ARCHITECTURE.md](ARCHITECTURE.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [Makefile](Makefile)
+- [README.md](README.md)
+- [_pkgdown.yml](_pkgdown.yml)
+- [packages](packages/)
+- [renv.lock](renv.lock)
+- [scripts](scripts/)
